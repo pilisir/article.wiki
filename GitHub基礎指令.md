@@ -22,7 +22,8 @@
   * -d：刪除分支，若需要合併但尚未合併，則無法刪除。
   * -D：強制刪除分支，不論該分支是否需要與其他分支做合併。
 * checkout：切換分支到當前的工作目錄(WD)。
-* merge：將指定分支合併到目前工作目錄(WD)的分支。
+* rebase：將該目前分支下的內容，更新至指定分支的內容，可能產生衝突。
+* merge：將指定分支合併到目前工作目錄(WD)的分支，可能產生衝突。
   * {branch_name}：合併一個分支，如 merge hotfix。
 * reflog：查看分支的歷程，查看的動作包含 commit, reset, checkout, merge 等。
 * stash：將分支目前的內容暫存，而不 commit，以便 checkout 到其他目錄做事。
