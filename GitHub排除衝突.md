@@ -38,3 +38,6 @@ git mergetool
 ```
 接著再次在 TortoiseGit 中打開衝突檔案，就會開啟 Beyond compare 來當作比較工具了，
 ## 參考
+### 參考網站
+[mergetool介紹](http://yodalee.blogspot.tw/2013/03/vimdiffgit-merge-conflict_28.html)
+[TortoiseGit設定外部比對工具](http://meegoo-tsui.github.io/blog/2014/08/04/tortoiseGit-with-BC/)
